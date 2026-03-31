@@ -1,0 +1,87 @@
+.bubble-row {
+  display: flex;
+  gap: 0.65rem;
+  animation: bubble-in 0.22s ease;
+  padding: 0.2rem 0;
+}
+
+@keyframes bubble-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.bubble-row--user {
+  flex-direction: row-reverse;
+}
+
+.avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+  font-weight: 700;
+  flex-shrink: 0;
+  margin-top: 2px;
+  border: 1px solid var(--border);
+  letter-spacing: 0;
+}
+
+.avatar--user {
+  background: var(--user-bg);
+  color: var(--user-text);
+  border-color: var(--user-bg);
+}
+
+.avatar--ai {
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+}
+
+.bubble {
+  max-width: 68%;
+  padding: 0.7rem 1rem;
+  border-radius: 14px;
+  line-height: 1.65;
+}
+
+.bubble--user {
+  background: var(--user-bg);
+  color: var(--user-text);
+  border-bottom-right-radius: 3px;
+}
+
+.bubble--ai {
+  background: var(--ai-bg);
+  border: 1px solid var(--border);
+  color: var(--ai-text);
+  border-bottom-left-radius: 3px;
+}
+
+.bubble-text {
+  font-family: 'Geist', sans-serif;
+  font-size: 0.88rem;
+  white-space: pre-wrap;
+  word-break: break-word;
+  margin: 0;
+}
+
+.bubble--user .bubble-text {
+  color: var(--user-text);
+}
+
+.bubble--ai .bubble-text {
+  color: var(--ai-text);
+}
+
+.bubble-label {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 0.35rem;
+}
